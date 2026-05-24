@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <!-- Sprout icon above the g -->
+  <g transform="translate(2, 2)">
+    <!-- Stem -->
+    <line x1="10" y1="22" x2="10" y2="14" stroke="#3DAA4A" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- Left leaf -->
+    <path d="M10,18 Q5,14 4,10 Q8,10 10,14" fill="#3DAA4A"/>
+    <!-- Right leaf -->
+    <path d="M10,16 Q15,12 16,8 Q12,9 10,13" fill="#4CBF5A"/>
+  </g>
+  <!-- grovita text -->
+  <text
+    x="2"
+    y="48"
+    font-family="'Arial Rounded MT Bold', 'Arial', sans-serif"
+    font-size="36"
+    font-weight="700"
+    fill="#3DAA4A"
+    letter-spacing="-0.5"
+  >grovita</text>
+</svg>
